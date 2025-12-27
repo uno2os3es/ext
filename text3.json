@@ -1,0 +1,10 @@
+{
+    "dat": "Data files (often text-based)",
+    "affix": "Affix files (often text-based)",
+    "old": "(Often text-based backups)",
+    "list": "(Often text-based lists)",
+    "body": "(Often text-based)",
+    "input": "(Often text-based)",
+    "sample": "(Often text-based)",
+    "test": "(Often text-based)"
+}
